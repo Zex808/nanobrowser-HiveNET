@@ -1,9 +1,7 @@
-// The page Chrome opens after Nanobrowser is removed: a short Google Form, in English for every language, asking why.
-// Its address carries nothing about the user.
-export const UNINSTALL_FORM =
-  'https://docs.google.com/forms/d/e/1FAIpQLSfWb8EUQ3Z0ey7nJ0ekbwuNPtBq_88M_2eZ4IxUQ8JiyyQhXA/viewform';
+// Modified by OasisAutomate, 2026.
+// No uninstall survey page is set for this fork.
 
-/** Sets the page at worker start. */
+/** Sets the page at worker start. No-op: uninstall URL intentionally left unset. */
 export function setUninstallPage(): void {
-  void chrome.runtime.setUninstallURL(UNINSTALL_FORM).catch(error => console.error('[uninstall] page not set', error));
+  // Intentionally not setting an uninstall URL.
 }

@@ -1,17 +1,17 @@
 {
   "extName": {
-    "message": "Nanobrowser"
+    "message": "HiveNET"
   },
   "extDescription": {
     "message": "An AI agent that works in your browser, in a side panel beside the page"
   },
   "actionTitle": {
-    "message": "Open Nanobrowser"
+    "message": "Open HiveNET"
   },
   "commandOpenPanel": {
-    "message": "Open the Nanobrowser panel"
+    "message": "Open the HiveNET panel"
   },
   "menuAskAboutSelection": {
-    "message": "Ask Nanobrowser about this"
+    "message": "Ask HiveNET about this"
   }
 }
