@@ -13,7 +13,17 @@ export function AboutSection() {
       <SettingsCard title="HiveNET" className="flex flex-col gap-1">
         <p className="text-sm">{t('about.version', { version: manifest.version })}</p>
         <p className="text-sm text-nb-muted">{t('about.license', { license: 'Apache-2.0' })}</p>
-        <p className="text-sm text-nb-muted">Based on <a className="text-nb-link underline" href="https://github.com/nanobrowser/nanobrowser" target="_blank" rel="noreferrer">Nanobrowser</a> (Apache 2.0)</p>
+        <p className="text-sm text-nb-muted">
+          Based on{' '}
+          <a
+            className="text-nb-link underline"
+            href="https://github.com/nanobrowser/nanobrowser"
+            target="_blank"
+            rel="noreferrer">
+            Nanobrowser
+          </a>{' '}
+          (Apache 2.0)
+        </p>
         <p className="text-sm">
           {t('about.website')}{' '}
           <a className="text-nb-link underline" href={websiteUrl('/', 'about')} target="_blank" rel="noreferrer">

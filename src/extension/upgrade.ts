@@ -169,6 +169,11 @@ const SEEDED: Array<{ title: string; content: string }> = [
     content:
       "Open the Nanobrowser repository at https://github.com/nanobrowser/nanobrowser and check if you've already starred it. If not, please support us by giving us a star!",
   },
+  // Historical: the old version seeded this Twitter follow prompt; keep it here so migration skips it.
+  {
+    title: '🐦 Follow us on X/Twitter!',
+    content: 'Follow us at https://x.com/nanobrowser_ai to stay updated on the latest news and features!',
+  },
 ];
 
 export interface OldFavorite {
