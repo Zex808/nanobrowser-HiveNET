@@ -1,4 +1,5 @@
-// The first run: the welcome page, opened when the extension is installed. Three steps: what Nanobrowser does with a
+// Modified by OasisAutomate, 2026.
+// The first run: the welcome page, opened when the extension is installed. Three steps: what HiveNET does with a
 // coach mark for Chrome's pin button; choosing a model (local or cloud, or Set it later); and three tips for safe use,
 // with a row that allows the browser features.
 // It uses Settings' type and cards, with the logo above the title.
@@ -163,7 +164,8 @@ function WelcomeStep() {
 }
 
 function ModelStep() {
-  const [choice, setChoice] = useState<'local' | 'cloud' | null>(null);
+  // Local-first: Ollama is the default choice so users start with a local model.
+  const [choice, setChoice] = useState<'local' | 'cloud' | null>('local');
   const options: Array<{ id: 'local' | 'cloud'; label: MessageKey; hint: MessageKey }> = [
     { id: 'local', label: 'welcome.model.local', hint: 'welcome.model.localHint' },
     { id: 'cloud', label: 'welcome.model.cloud', hint: 'welcome.model.cloudHint' },
